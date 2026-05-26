@@ -49,7 +49,7 @@ i.css {
 							<%
 								long id = DataUtility.getLong(request.getParameter("id"));
 
-								if (dto.getId() != null) {
+								if (dto!= null&& dto.getId()>0) {
 							%>
 							<h3 class="text-center text-primary">Update College</h3>
 							<%
@@ -99,7 +99,7 @@ i.css {
 									value="<%=DataUtility.getTimestamp(dto.getModifiedDatetime())%>">
 							</div>
 							<div class="md-form">
-								<span class="pl-sm-5"><b>Name</b><span
+								<span class="pl-sm-5"><b>College Name</b><span
 									style="color: red;">*</span></span> </br>
 								<div class="col-sm-12">
 									<div class="input-group">

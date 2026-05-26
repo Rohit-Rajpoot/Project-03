@@ -104,12 +104,12 @@ public class UserModelTest {
 		UserDTO dto = new UserDTO();
 		SimpleDateFormat sdf = new SimpleDateFormat("dd-MM-yyyy");
 		
-		dto.setFirstName("Rohit");
-		dto.setLastName("Rajput");
-		dto.setDob(sdf.parse("18-01-1999"));
+		dto.setFirstName("Rohit Rajpoot");
+		dto.setLastName("Tomar");
+		dto.setDob(sdf.parse("18-01-2005"));
 		dto.setConfirmPassword("Pass@123");
 		dto.setPassword("Pass@123");
-		dto.setLogin("rohit@gmail.com");
+		dto.setLogin("Rohit Rajpoottomar@gmail.com");
 		dto.setGender("male");
 		dto.setUnSuccessfullLogin(2);
 
@@ -117,8 +117,8 @@ public class UserModelTest {
 		dto.setModifiedBy("admin");
 		dto.setRoleId(1);
 		dto.setMobileNo("7697687749");
-		dto.setRegisteredIP("rohit@gmail.com");
-		dto.setLoginIP("rohit@gmail.com");
+		dto.setRegisteredIP("Rohit Rajpoottomar@gmail.com");
+		dto.setLoginIP("Rohit Rajpoottomar@gmail.com");
 		dto.setLastLogin(new Timestamp(new Date().getTime()));
 		dto.setCreatedDatetime(new Timestamp(new Date().getTime()));
 		dto.setModifiedDatetime(new Timestamp(new Date().getTime()));

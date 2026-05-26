@@ -1,4 +1,5 @@
 package in.co.rays.project_3.model;
+
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.HashMap;
@@ -231,7 +232,9 @@ public class UserModelHibImp implements UserModelInt {
 				criteria.setMaxResults(pageSize);
 			}
 			list = (ArrayList<UserDTO>) criteria.list();
+
 		} catch (HibernateException e) {
+			e.printStackTrace();
 			throw new ApplicationException("Exception in user search");
 		} finally {
 			session.close();
@@ -241,7 +244,7 @@ public class UserModelHibImp implements UserModelInt {
 	}
 
 	public UserDTO authenticate(String login, String password) throws ApplicationException {
-		
+
 		Session session = null;
 		UserDTO dto = null;
 		session = HibDataSource.getSession();

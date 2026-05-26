@@ -263,13 +263,12 @@ public class UserCtl extends BaseCtl {
 
 		populateBean(dto, request);
 
-
 		log.debug("UserRegistrationCtl Method populatedto Ended");
 
 		return dto;
 
 	}
-	
+
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 
 			throws IOException, ServletException {
@@ -329,7 +328,6 @@ public class UserCtl extends BaseCtl {
 		if (OP_SAVE.equalsIgnoreCase(op) || OP_UPDATE.equalsIgnoreCase(op)) {
 
 			UserDTO dto = (UserDTO) populateDTO(request);
-
 
 			try {
 

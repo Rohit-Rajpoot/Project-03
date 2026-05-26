@@ -47,7 +47,7 @@ public class JasperCtl extends BaseCtl {
 			ResourceBundle rb = ResourceBundle.getBundle("in.co.rays.project_3.bundle.system");
 
 			InputStream jrxmlStream = new FileInputStream(rb.getString("jasperctl"));
-			
+
 			JasperReport jasperReport = JasperCompileManager.compileReport(jrxmlStream);
 //
 // /* Compilation of jrxml file */

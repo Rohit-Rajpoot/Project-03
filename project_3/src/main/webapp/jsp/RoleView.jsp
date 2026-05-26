@@ -57,7 +57,7 @@ background-repeat: no-repeat;
 							<%
 								long id = DataUtility.getLong(request.getParameter("id"));
 
-								if  (dto != null && dto.getId() > 0) {
+								if (dto!=null && dto.getId()>0) {
 							%>
 
 							<h3 class="text-center text-primary font-weight-bold">Update
@@ -149,7 +149,7 @@ background-repeat: no-repeat;
 							</div>
 							</br> </br>
 							<%
-								if  (dto != null && dto.getId() > 0) {
+								if (id > 0) {
 							%>
 							<div class="text-center">
 
