@@ -46,9 +46,16 @@ public class JasperCtl extends BaseCtl {
 
 			ResourceBundle rb = ResourceBundle.getBundle("in.co.rays.project_3.bundle.system");
 
-			InputStream jrxmlStream = new FileInputStream(rb.getString("jasperctl"));
+//			InputStream jrxmlStream = new FileInputStream(rb.getString("jasperctl"));
+			
+			String reportPath = System.getenv("JASPER_FILE");
 
-			JasperReport jasperReport = JasperCompileManager.compileReport(jrxmlStream);
+			// fallback to properties file if ENV not set
+			if (reportPath == null || reportPath.isEmpty()) {
+				reportPath = rb.getString("jasperctl");
+			}
+
+			JasperReport jasperReport = JasperCompileManager.compileReport(reportPath);
 //
 // /* Compilation of jrxml file */
 // JasperReport jasperReport =JasperCompileManager
